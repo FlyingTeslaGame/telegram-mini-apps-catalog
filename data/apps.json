@@ -1,7 +1,7 @@
 {
   "repo": "coolpac/telegram-mini-apps-catalog",
   "updated": "2026-10-12",
-  "count": 29,
+  "count": 30,
   "apps": [
     {
       "name": "Arena Defense",
@@ -44,7 +44,7 @@
       "status": "ok"
     },
     {
-      "name": "KeyFire Games",
+      "name": "Flying Tesla",       "url": "https://t.me/FlyingTeslaGameBot",       "description": "Flip, dodge spikes and bombs, hit nitro and stick the landing to earn $FT in this free Telegram stunt game with 5 Tesla cars and FT Rush races.",       "category": "Games",       "contributedBy": "FlyingTeslaGame"     },     {       "name": "KeyFire Games",
       "url": "https://keyfire.github.io/games/",
       "description": "Ten casual Telegram mini games (2048, Sudoku, Klondike, Bubble Pop, Backgammon and more) in five languages.",
       "category": "Games",
